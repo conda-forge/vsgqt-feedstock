@@ -11,7 +11,7 @@ source:
   sha256: be7783e8cd5841bdfadbb1fbb5b801094b5f17d600d78f4eed48610cd89f2663
 
 build:
-  number: 0
+  number: 1
   script:
     - if: win
       then: call "%RECIPE_DIR%\\build.bat"
